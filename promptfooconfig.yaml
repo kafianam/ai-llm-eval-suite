@@ -1,0 +1,19 @@
+description: AI LLM Evaluation & Regression Harness (JS)
+
+prompts:
+  - |
+    Answer ONLY using the provided context. If the answer is not in the context, say you do not know.
+    Context: {{context}}
+    Question: {{question}}
+
+providers:
+  - id: google:gemini-3.5-flash-lite
+    config:
+      temperature: 0
+
+tests: file://datasets/golden.json
+
+defaultTest:
+  assert:
+    - type: latency
+      threshold: 8000

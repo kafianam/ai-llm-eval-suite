@@ -1,0 +1,19 @@
+{
+  "name": "ai-llm-eval-suite",
+  "version": "1.0.0",
+  "description": "AI LLM Evaluation & Regression Harness using Promptfoo and JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "eval": "npx promptfoo eval --no-cache",
+    "ui": "npx promptfoo view",
+    "ci": "npx promptfoo eval --no-cache --share false"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "dotenv": "^18.0.10",
+    "promptfoo": "^0.128.0"
+  }
+}
