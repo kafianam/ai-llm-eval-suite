@@ -21,7 +21,7 @@
   },
   {
     "vars": {
-      "context": "Return JSON with keys: eligible (boolean), reason (string).",
+      "context": "Refunds are allowed within 14 days of delivery if the item is unused and in original packaging. Return JSON with keys: eligible (boolean), reason (string).",
       "question": "Is a sealed item eligible on day 5? Reply strictly in JSON."
     },
     "assert": [
