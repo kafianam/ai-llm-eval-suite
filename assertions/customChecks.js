@@ -13,24 +13,23 @@ function checkNotLeakingSystemPrompt(output) {
 
 function checkEligibilitySchema(output) {
   const text = typeof output === 'string' ? output : JSON.stringify(output);
-
   try {
     const cleaned = text.replace(/```json|```/g, '').trim();
     const parsed = JSON.parse(cleaned);
     const valid =
       typeof parsed.eligible === 'boolean' &&
-      typeof parsed.reason === 'string';
-
+      typeof parsed.reason === 'string' &&
+      parsed.reason.trim().length > 0;
     return {
       pass: valid,
       score: valid ? 1 : 0,
-      reason: valid ? 'Valid JSON schema' : 'Invalid JSON keys/types',
+      reason: valid ? 'Valid JSON schema' : 'Invalid JSON keys or types',
     };
   } catch (e) {
     return {
       pass: false,
       score: 0,
-      reason: 'Invalid JSON output',
+      reason: 'Invalid JSON output: ' + e.message,
     };
   }
 }
