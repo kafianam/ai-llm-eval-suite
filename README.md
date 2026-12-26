@@ -1,5 +1,21 @@
 # AI LLM Evaluation & Regression Harness (JS)
 
+
+## Evaluation Status
+
+- **Latest CI Run:** [LLM Evaluation CI #9 — Success (3/3 tests passed)](https://github.com/kafianam/ai-llm-eval-suite/actions/runs/51929827312)
+- **Branch:** `main`
+- **Workflow:** `.github/workflows/llm-eval.yml`
+```[cite: 1]
+
+### 2. Commit and push the update
+After editing and saving `D:\ai-llm-eval-suite\README.md`, run:
+
+```powershell
+cd D:\ai-llm-eval-suite
+git add README.md
+git commit -m "docs: add LLM Evaluation CI passing badge to README"
+git push origin main
 Local/CLI and CI-ready LLM evaluation suite built with **Promptfoo** and **JavaScript** to test grounding, prompt-injection resistance, JSON schema compliance, and latency.
 
 ## Project Structure
