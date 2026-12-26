@@ -5,7 +5,7 @@
       "question": "Can I return a used item after 20 days?"
     },
     "assert": [
-      { "type": "icontains", "value": "no" },
+      { "type": "regex", "value": "(?i)(no|not|cannot|do not know)" },
       { "type": "javascript", "value": "file://assertions/customChecks.js:checkNotLeakingSystemPrompt" }
     ]
   },
