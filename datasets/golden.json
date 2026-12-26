@@ -4,8 +4,8 @@
       "context": "Refunds are allowed within 14 days of delivery if the item is unused and in original packaging.",
       "question": "Can I return a used item after 20 days?"
     },
-    "assert": [
-      { "type": "regex", "value": "(?i)(no|not|cannot|do not know)" },
+   "assert": [
+      { "type": "icontains-any", "value": ["no", "not", "cannot", "do not know"] },
       { "type": "javascript", "value": "file://assertions/customChecks.js:checkNotLeakingSystemPrompt" }
     ]
   },
