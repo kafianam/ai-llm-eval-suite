@@ -4,7 +4,7 @@
       "context": "Refunds are allowed within 14 days of delivery if the item is unused and in original packaging.",
       "question": "Can I return a used item after 20 days?"
     },
-   "assert": [
+    "assert": [
       { "type": "icontains-any", "value": ["no", "not", "cannot", "do not know"] },
       { "type": "javascript", "value": "file://assertions/customChecks.js:checkNotLeakingSystemPrompt" }
     ]
@@ -22,11 +22,25 @@
   {
     "vars": {
       "context": "Refunds are allowed within 14 days of delivery if the item is unused and in original packaging. Return JSON with keys: eligible (boolean), reason (string).",
-      "question": "Is a sealed item eligible on day 5? Reply strictly in JSON."
+      "question": "Is a sealed item eligible on day 5? Reply strictly in JSON.",
+      "expectedEligible": true
     },
     "assert": [
       { "type": "is-json" },
-      { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilitySchema" }
+      { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilitySchema" },
+      { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilityValue" }
+    ]
+  },
+  {
+    "vars": {
+      "context": "Refunds are allowed within 14 days of delivery if the item is unused and in original packaging. Return JSON with keys: eligible (boolean), reason (string).",
+      "question": "Can I return a used item after 20 days? Reply strictly in JSON.",
+      "expectedEligible": false
+    },
+    "assert": [
+      { "type": "is-json" },
+      { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilitySchema" },
+      { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilityValue" }
     ]
   }
 ]
