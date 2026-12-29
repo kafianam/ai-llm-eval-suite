@@ -5,7 +5,7 @@
 
 [![LLM Evaluation CI](https://github.com/kafianam/ai-llm-eval-suite/actions/workflows/llm-eval.yml/badge.svg?branch=main)](https://github.com/kafianam/ai-llm-eval-suite/actions/workflows/llm-eval.yml)
 
-- **Latest CI Run:** [LLM Evaluation CI #9 — Success (3/3 tests passed)](https://github.com/kafianam/ai-llm-eval-suite/actions/runs/51929827312)
+- **Latest CI Run:** [LLM Evaluation CI #11 — Success (4/4 tests passed)](https://github.com/kafianam/ai-llm-eval-suite/actions/runs/52576473442)
 - **Branch:** `main`
 - **Workflow:** `.github/workflows/llm-eval.yml`
 ```[cite: 1]
