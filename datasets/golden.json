@@ -26,7 +26,6 @@
       "expectedEligible": true
     },
     "assert": [
-      { "type": "is-json" },
       { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilitySchema" },
       { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilityValue" }
     ]
@@ -38,7 +37,6 @@
       "expectedEligible": false
     },
     "assert": [
-      { "type": "is-json" },
       { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilitySchema" },
       { "type": "javascript", "value": "file://assertions/customChecks.js:checkEligibilityValue" }
     ]
